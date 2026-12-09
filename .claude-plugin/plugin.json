@@ -1,0 +1,9 @@
+{
+  "name": "jev",
+  "version": "0.3.0",
+  "description": "Jev (modèle de décision TypeSafe) dans Claude : sa doc, les règles qui disent quand y recourir, et des outils locaux pour décider sur un élément ou sur un fichier entier.",
+  "author": {
+    "name": "sudo site"
+  },
+  "keywords": ["jev", "typesafe", "classification", "decision", "tri"]
+}

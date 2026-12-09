@@ -1,0 +1,14 @@
+{
+  "name": "sudo-site",
+  "description": "Plugin Jev pour Claude : décisions typées (choix, note, oui ou non) en masse sur du texte.",
+  "owner": {
+    "name": "sudo site"
+  },
+  "plugins": [
+    {
+      "name": "jev",
+      "source": "./",
+      "description": "Jev (modèle de décision TypeSafe) dans Claude : trier, classer et noter de longues listes de texte, avec une probabilité par réponse."
+    }
+  ]
+}
